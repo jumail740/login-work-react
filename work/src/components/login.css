@@ -1,0 +1,60 @@
+.form{
+    border: 1px solid black;
+    width: 400px;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(15, 164, 201);
+}
+h1{
+    text-transform: uppercase;
+    font-size: xx-large;
+    font-weight: bolder;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.frm{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.user{
+    display: flex;
+    gap: 30px;
+    padding:10px 20px;
+}
+.email{
+    display: flex;
+    gap: 30px;
+    padding-left: 60px;
+}
+.pass{
+    display: flex;
+    gap: 30px;
+    padding-left: 30px;
+}
+.user input{
+    padding: 5px;
+}
+.email input{
+    padding: 5px;
+}
+.pass input{
+    padding: 5px;
+}
+.buttons{
+    padding-left: 120px;
+}.emm{
+    padding-right: -100px;
+}
+.txt{
+    padding-left: 100px;
+}
+.formmm{
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
